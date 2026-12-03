@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ECS Technologies - Automação, inteligência e inovação tecnológica.">
+<meta name="theme-color" content="#172B24">
+<title>ECS Technologies | Tecnologia e Inovação</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F4F7F4;
+    color: #172B24;
+    line-height: 1.7;
+}
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 25px;
+}
+header {
+    background: #172B24;
+    color: white;
+    padding: 22px 0;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo strong {
+    font-size: 27px;
+    letter-spacing: 5px;
+}
+.logo small {
+    display: block;
+    color: #A9C8B5;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+nav a {
+    color: #DDE9E0;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+.hero {
+    background: radial-gradient(ellipse at top right,
+    #426752, #172B24 75%);
+    color: white;
+    padding: 100px 0;
+}
+.eyebrow {
+    color: #A9C8B5;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+h1 {
+    font-size: clamp(36px, 6vw, 70px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin: 25px 0;
+}
+.hero p {
+    color: #DDE9E0;
+    font-size: 19px;
+    max-width: 680px;
+}
+.button {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 8px;
+    background: #A9C8B5;
+    color: #172B24;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 28px;
+}
+.button:hover {
+    background: #C8DED0;
+}
+section {
+    padding: 75px 0;
+}
+h2 {
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.section-label {
+    color: #426752;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+.card {
+    background: white;
+    border: 1px solid #DCE6DE;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(23,43,36,.05);
+}
+.card h3 {
+    font-size: 26px;
+    margin: 20px 0 12px;
+    line-height: 1.3;
+}
+.card p {
+    color: #506359;
+    margin-bottom: 15px;
+}
+.card ul {
+    padding-left: 20px;
+    margin: 20px 0;
+}
+.tag {
+    display: inline-block;
+    background: #E4EEE6;
+    color: #304C40;
+    padding: 6px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+.about {
+    background: #E4EEE6;
+}
+.contact {
+    background: #304C40;
+    color: white;
+}
+.contact p {
+    max-width: 700px;
+}
+footer {
+    background: #172B24;
+    color: #A9C8B5;
+    text-align: center;
+    font-size: 13px;
+    padding: 30px 20px;
+}
+@media(max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        padding: 65px 0;
+    }
+    section {
+        padding: 45px 0;
+    }
+    nav a {
+        margin: 0 15px 0 0;
+    }
+    h2 {
+        font-size: 29px;
+    }
+    .card {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+    <div class="logo">
+        <svg width="48" height="48" viewBox="0 0 48 48"
+        fill="none" stroke="#A9C8B5" stroke-width="2.5"
+        aria-hidden="true">
+            <path d="M24 3 L43 14 V34 L24 45 L5 34 V14 Z"/>
+            <path d="M5 14 L24 25 L43 14 M24 25 V45"/>
+        </svg>
+        <div>
+            <strong>ECS</strong>
+            <small>TECHNOLOGIES</small>
+        </div>
+    </div>
+    <div>
+        <a href="#solucoes">Soluções</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </div>
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="hero">
+<div class="container">
+    <div class="eyebrow">
+        AUTOMAÇÃO · INTELIGÊNCIA · INOVAÇÃO
+    </div>
+    <h1>Transformando inteligência em soluções reais.</h1>
+    <p>
+        Desenvolvemos tecnologia própria para simplificar
+        operações, transformar dados em informação útil
+        e apoiar o desenvolvimento de novos negócios.
+    </p>
+    <a class="button" href="#solucoes">
+        Conheça nossas soluções
+    </a>
+</div>
+</div>
+
+<section id="solucoes">
+<div class="container">
+    <div class="section-label">NOSSO PORTFÓLIO</div>
+    <h2>Tecnologia aplicada a desafios reais.</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <span class="tag">Lançamento controlado</span>
+            <h3>ThunderPromo Partners</h3>
+            <p>
+                Plataforma de automação comercial
+                desenvolvida para afiliados de marketplaces.
+                Organize suas ofertas, canais de divulgação
+                e operações comerciais.
+            </p>
+            <ul>
+                <li>Coleta inteligente de ofertas Shopee</li>
+                <li>Seleção e classificação de oportunidades</li>
+                <li>Automação de publicações em canais autorizados</li>
+                <li>Monitoramento operacional e de comissões</li>
+                <li>Integrações adicionais em desenvolvimento</li>
+            </ul>
+            <a class="button" href="#contato">
+                Informações comerciais
+            </a>
+        </article>
+
+        <article class="card">
+            <span class="tag">Em desenvolvimento e validação</span>
+            <h3>CryptoHunter Pro</h3>
+            <p>
+                Sistema de inteligência de mercado voltado
+                ao monitoramento e análise de potenciais
+                oportunidades de arbitragem de criptoativos.
+            </p>
+            <ul>
+                <li>Monitoramento de múltiplos mercados</li>
+                <li>Análise de diferenças de preços</li>
+                <li>Avaliação de custos operacionais</li>
+                <li>Simulação de oportunidades</li>
+            </ul>
+            <p>
+                Projeto experimental, sem execução de ordens
+                reais nesta fase e sem garantia de retorno financeiro.
+            </p>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<section id="sobre" class="about">
+<div class="container">
+    <div class="section-label">SOBRE NÓS</div>
+    <h2>Inovação com propósito.</h2>
+    <p>
+        A ECS Technologies é uma iniciativa de desenvolvimento
+        de soluções digitais próprias, com foco em automação,
+        inteligência artificial e análise de dados.
+    </p>
+    <br>
+    <p>
+        Nosso propósito é transformar desafios operacionais
+        e comerciais em soluções inteligentes, acessíveis,
+        responsáveis e escaláveis.
+    </p>
+</div>
+</section>
+
+<section id="contato" class="contact">
+<div class="container">
+    <h2>Vamos construir novas oportunidades.</h2>
+    <p>
+        Conheça nossos projetos e acompanhe nossas novidades
+        por meio da página institucional da ECS Technologies
+        no LinkedIn.
+    </p>
+    <a class="button"
+       href="https://www.linkedin.com/company/145552119/"
+       target="_blank"
+       rel="noopener noreferrer">
+       ECS Technologies no LinkedIn
+    </a>
+</div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 ECS Technologies. Todos os direitos reservados.</p>
+    <p>Transformando inteligência em soluções reais.</p>
+</footer>
+
+</body>
+</html>
